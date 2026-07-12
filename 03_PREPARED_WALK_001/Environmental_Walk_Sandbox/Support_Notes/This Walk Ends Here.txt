@@ -1,0 +1,33 @@
+This Walk Ends Here
+
+This file marks the end of the currently provided Support_Notes branch for the Environmental Walk.
+
+It is a stopping point.
+
+It is not a completeness claim.
+
+The current repository still carries visible gaps:
+
+- the packet route-control shell is incomplete;
+- the semantic support-note layer is incomplete;
+- Potent activation remains paused.
+
+Those gaps are recorded in:
+
+ENVIRONMENTAL_POTENT_SUPPORT_NOTE_GAP_BOUNDARY_001.md
+
+Direct primary-source contact may continue through the human Prepared Walk.
+
+This stopping point does not authorize continuing beyond the available route, inventing missing support, or treating absent files as present.
+
+A prepared ending is useful because it tells the reader where the present path stops.
+
+When this branch ends, return to the previous level.
+
+Missing route control is not missing source.
+
+Missing support is not missing source.
+
+A visible ending is not a claim that nothing is missing.
+
+The walk ends here for this branch.

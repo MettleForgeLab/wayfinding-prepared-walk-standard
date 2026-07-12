@@ -1,0 +1,62 @@
+Wayfinding Prepared Walk Standard
+Copyright © 2026 Mettle Forge Lab
+
+LICENSE SCOPE
+
+Except where otherwise noted, Mettle Forge Lab-authored textual
+documentation, specifications, annotations, manifests, support notes, and
+project-authored publication materials in this repository are licensed under
+the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+License deed:
+https://creativecommons.org/licenses/by/4.0/
+
+Full legal code:
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+Under CC BY 4.0, reusers may share and adapt the licensed material for any
+purpose, including commercially, provided they give appropriate credit,
+provide a link to the license, and indicate whether changes were made. No
+additional restrictions may be applied that prevent others from exercising
+the licensed rights.
+
+PREFERRED ATTRIBUTION
+
+Wayfinding Prepared Walk Standard, Mettle Forge Lab, licensed under CC BY 4.0.
+
+EXCLUSIONS
+
+This license does not apply to:
+
+1. Third-party source material, source text, images, records, publications,
+   metadata, or other third-party content referenced, quoted, described, or
+   linked from this repository.
+
+2. External Sound Transit documents or other external evidence surfaces.
+   Their presence in citations, manifests, checksums, route handholds, or
+   retrieval guidance does not place those works under this license.
+
+3. Mettle Forge Lab names, logos, trade dress, brand marks, or other brand
+   identifiers, including MFL_Logo_2-Transp.png. Those materials are not
+   licensed for reuse by this file unless Mettle Forge Lab provides separate
+   written terms.
+
+4. Software, scripts, executable code, or workflow automation that carries a
+   separate license notice. No software license is implied by this document.
+
+5. Material marked confidential, restricted, internal, reference-only,
+   release-only, pending review, or otherwise excluded by an artifact-specific
+   notice, manifest, publication ledger, or boundary record.
+
+NO ENDORSEMENT
+
+The license does not grant permission to imply endorsement by Mettle Forge Lab
+or by any third-party source publisher.
+
+NOTICES
+
+See THIRD_PARTY_NOTICES.md, the source manifests, and
+00_PROJECT/SOURCE_PUBLICATION_LEDGER.md for artifact-specific boundaries.
+
+Where this repository and the CC BY 4.0 legal code differ, the CC BY 4.0 legal
+code governs the licensed material.

@@ -1,0 +1,30 @@
+# Working assemblies and held publication surfaces
+/03A – Walking with Evidence.html
+/03B – Walking with Evidence-Sandboxes/
+/03C – Prepared Walk No. 001.html
+/KBIN-ENVIRONMENTAL_POTENT/
+/KBIN-FUNDING_POTENT/
+/KBIN-MAINTENANCE_POTENT/
+/MFL_Logo_2-Transp.png
+
+# Source binaries and archives require publication review
+*.pdf
+*.zip
+*.7z
+
+# Local, editor, and operating-system residue
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.log
+~$*
+
+# Local environment and secret-bearing files
+.env
+.env.*
+!.env.example
